@@ -1,4 +1,5 @@
 [![](https://img.shields.io/github/stars/AlexxIT?style=flat-square&logo=github)][1] ![](https://img.shields.io/github/followers/AlexxIT?style=flat-square&logo=github)
+[![AlexxIT on GitRanks](https://gitranks.com/badge/user/AlexxIT/rank.svg)](https://gitranks.com/profile/AlexxIT)
 
 [1]: https://github.com/AlexxIT
 [2]: https://github.com/AlexxIT/go2rtc
