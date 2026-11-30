@@ -81,6 +81,7 @@
 ## Speeches
 
 - [VideoTech - Real-time стриминг IP-камер в разных форматах средствами open source](https://www.youtube.com/watch?v=7SSnh8GhxCg)
+- [HighLoad++ - Особенности разработки Open Source-приложения для real-time-стриминга IP-камер](https://www.youtube.com/watch?v=SkDHl_g23q4)
 - [GolangConf - Go в умном доме: опыт успешной интеграции](https://www.youtube.com/watch?v=dlw8T3H6NAo)
 - [HighLoad++ - Open-Source-трибуна](https://www.youtube.com/watch?v=DEn7ug-sJYg)
 
