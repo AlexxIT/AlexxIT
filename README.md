@@ -37,27 +37,28 @@
   Windows batch scripts, Python Virtual Environments
 - [StreamAssist](https://github.com/AlexxIT/StreamAssist) - Turn almost any camera and almost any speaker into a local voice assistant  
   ![](https://img.shields.io/github/stars/AlexxIT/StreamAssist?style=flat-square&logo=github)
-- [YandexDialogs](https://github.com/AlexxIT/YandexDialogs) - Управление Home Assistant через Яндекс.Диалоги  
-  ![](https://img.shields.io/github/stars/AlexxIT/YandexDialogs?style=flat-square&logo=github)
 - [DashCast](https://github.com/AlexxIT/DashCast) - Cast any site from Home Assistant to Chromecast  
   ![](https://img.shields.io/github/stars/AlexxIT/DashCast?style=flat-square&logo=github)
+- [YandexDialogs](https://github.com/AlexxIT/YandexDialogs) - Управление Home Assistant через Яндекс.Диалоги  
+  ![](https://img.shields.io/github/stars/AlexxIT/YandexDialogs?style=flat-square&logo=github)
+- [SmartScaleConnect](https://github.com/AlexxIT/SmartScaleConnect) - Sync smart scale data between different ecosystems  
+  ![](https://img.shields.io/github/stars/AlexxIT/SmartScaleConnect?style=flat-square&logo=github)
 - [PythonScriptsPro](https://github.com/AlexxIT/PythonScriptsPro) - Advanced version of python scripts for Home Assistant without limits  
   ![](https://img.shields.io/github/stars/AlexxIT/PythonScriptsPro?style=flat-square&logo=github)
 - [Dataplicity](https://github.com/AlexxIT/Dataplicity) - Public HTTPS access to Home Assistant with Dataplicity service  
   ![](https://img.shields.io/github/stars/AlexxIT/Dataplicity?style=flat-square&logo=github)
 - [SSHCommand](https://github.com/AlexxIT/SSHCommand) - Run SSH commands on remote host from Home Assistant  
   ![](https://img.shields.io/github/stars/AlexxIT/SSHCommand?style=flat-square&logo=github)
-- [SmartScaleConnect](https://github.com/AlexxIT/SmartScaleConnect) - Sync smart scale data between different ecosystems  
-  ![](https://img.shields.io/github/stars/AlexxIT/SmartScaleConnect?style=flat-square&logo=github)
-- [MorphNumbers](https://github.com/AlexxIT/MorphNumbers) - Компонент Home Assistant для работы с числительными в Jinja2  
-  ![](https://img.shields.io/github/stars/AlexxIT/MorphNumbers?style=flat-square&logo=github)
 - [FasterWhisper](https://github.com/AlexxIT/FasterWhisper) - Home Assistant integration with a local Speech-to-Text engine  
   ![](https://img.shields.io/github/stars/AlexxIT/FasterWhisper?style=flat-square&logo=github)
+- [MorphNumbers](https://github.com/AlexxIT/MorphNumbers) - Компонент Home Assistant для работы с числительными в Jinja2  
+  ![](https://img.shields.io/github/stars/AlexxIT/MorphNumbers?style=flat-square&logo=github)
+- [Jura Coffee Machines](https://github.com/AlexxIT/Jura) - Control Jura Coffee Machines via Bluetooth module from Home Assistant  
+  ![](https://img.shields.io/github/stars/AlexxIT/Jura?style=flat-square&logo=github)
 
 ## Other projects
 
-- [Ergomotion Smart Beds](https://github.com/AlexxIT/Ergomotion) - Control Ergomotion Smart Beds via Bluetooth module from Home Assistant
-- [Jura Coffee Machines](https://github.com/AlexxIT/Jura) - Control Jura Coffee Machines via Bluetooth module from Home Assistant
+- [Ergomotion Smart Beds](https://github.com/AlexxIT/Ergomotion) - Control Ergomotion Smart Beds via Bluetooth module from Home AssistantBluetooth module from Home Assistant
 - [Hass Diagnostics](https://github.com/AlexxIT/HassDiagnostics) - Diagnostics entities for Home Assistant
 - [OpenmiIO](https://github.com/AlexxIT/openmiio_agent) - Daemon app for Xiaomi Gateways  
   Golang, MIPS, ARM, MQTT, miIO, serial, Silicon Labs EFR32, Lua, JSON-RPC
