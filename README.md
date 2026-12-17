@@ -1,5 +1,7 @@
 # AlexxIT
 
+<img align="right" width="360" src="go2rtc-ai.jpg" alt="go2rtc and AI">  
+
 Connecting things that were never designed to work together.
 
 **Open Source · Real-time Streaming · Reverse Engineering · Smart Home**
@@ -19,15 +21,13 @@ Connecting things that were never designed to work together.
 [10]: https://github.com/AlexxIT/go2rtc/releases
 [11]: https://github.com/AlexxIT/go2rtc/pkgs/container/go2rtc
 
-## Main project: [go2rtc][2]
+**Main project:** [go2rtc][2]
 
-Ultimate camera streaming application and universal low-latency media gateway.
+Ultimate camera streaming application and universal low-latency media gateway. Integrated into [Home Assistant](https://www.home-assistant.io/integrations/go2rtc/) and [Frigate](https://frigate.video/).
 
-Integrated into [Home Assistant](https://www.home-assistant.io/integrations/go2rtc/) and [Frigate](https://frigate.video/).
+[![](https://img.shields.io/github/stars/AlexxIT/go2rtc?style=flat&logo=github)][2] [![](https://img.shields.io/docker/pulls/alexxit/go2rtc?style=flat&logo=docker&logoColor=white&label=docker%20pulls)][3] [![](https://img.shields.io/github/downloads/AlexxIT/go2rtc/total?label=release%20downloads&color=blue&style=flat&logo=github)][10]
 
-[![](https://img.shields.io/github/stars/AlexxIT/go2rtc?style=flat&logo=github)][2] [![](https://img.shields.io/docker/pulls/alexxit/go2rtc?style=flat&logo=docker&logoColor=white&label=docker%20pulls)][3] [![](https://img.shields.io/badge/dynamic/json?url=https://ghcr-badge.elias.eu.org/api/AlexxIT/go2rtc/go2rtc&query=downloadCount&label=github%20pulls&logo=github&style=flat&color=blue)][11] [![](https://img.shields.io/github/downloads/AlexxIT/go2rtc/total?label=release%20downloads&color=blue&style=flat&logo=github)][10]
-
-**Go · WebRTC · RTSP · HomeKit · FFmpeg · Docker**
+**Go · WebRTC · RTSP · HomeKit · FFmpeg · Docker** <br clear="all">
 
 ## Smart home projects
 
